@@ -1,0 +1,17 @@
+{
+ "name": "sslb_maskalign",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.9048,
+ "chance": 0.5308,
+ "first10_loss": 0.46198,
+ "last10_loss": 0.14399,
+ "gpu_h": 0.015,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:23",
+ "notes": "MaskAlign (Xue et al. 2023): student sees only 30 % visible patches (no reconstruction); dynamic alignment - adapters on the last 4 student blocks, learned softmax weights - aligned to the teacher features of the visible patches (cosine); pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
